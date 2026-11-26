@@ -61,4 +61,4 @@
 | 기록 | 내용 |
 | :--- | :--- |
 | [**university-coursework**](https://github.com/jo-d-h/university-coursework) | 2022년~2026년 1학기 대학 프로그래밍 실습 아카이브. |
-| [**Problem_Solved**](https://github.com/jo-d-h/Problem_Solved) | ASCODE와 프로그래머스 코딩 문제 개인 풀이 모음 |
+| [**Problem_Solved**](https://github.com/jo-d-h/Problem_Solved) | ASCODE와 프로그래머스, 백준 온라인 코딩 문제 개인 풀이 모음 |
