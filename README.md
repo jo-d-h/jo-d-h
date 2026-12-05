@@ -13,7 +13,7 @@
 
 | 프로젝트 | 내용 | 상태 |
 | :--- | :--- | :--- |
-| [**AI 기반 지능형 침수 감지 및 도로 안전 관리 시스템**](#ai-기반-지능형-침수-감지-및-도로-안전-관리-시스템) | 카메라로 지하차도·터널의 침수 위험을 감지하고 경보, 관제, 대응 기록으로 연결하는 팀 캡스톤 | 교내 콜라보 프로젝트 경진대회 **최우수상(1등)** |
+| [**AI 기반 지능형 침수 감지 및 도로 안전 관리 시스템**](#ai-기반-지능형-침수-감지-및-도로-안전-관리-시스템) | 카메라로 지하차도·터널의 침수 위험을 감지하고 경보, 관제, 대응 기록으로 연결하는 팀 캡스톤 | ![Completed](https://img.shields.io/badge/Completed-166534?style=flat-square) |
 | [**NotiFilter**](https://github.com/jo-d-h/NotiFilter) | 안드로이드 사용자를 위한 개인 맞춤형 온디바이스 알림 필터 | ![Early Development](https://img.shields.io/badge/Early%20Development-1D4ED8?style=flat-square) |
 | [**부산의 밤, 빛으로 잇다**](https://github.com/jo-d-h/Busan-Drone-Show) | 부산의 바다와 도시를 6개 장면으로 표현한 2,500대 규모의 3D 드론쇼 시뮬레이션 | ![Completed](https://img.shields.io/badge/Completed-166534?style=flat-square) |
 
