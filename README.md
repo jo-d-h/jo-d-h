@@ -36,12 +36,6 @@
 
 **팀 시연 결과** · 수조에서 수위를 올리며 주의 → 경고 → 위험 단계가 차례로 확정되고, 단계별 이메일이 수신되며, 관제 화면에 같은 단계가 표시되는 것을 확인했습니다. 실제 지하차도의 카메라 환경에서 반복 검증하는 것은 후속 과제입니다.
 
-### 🔔 NotiFilter
-
-중요한 알림을 놓치지 않도록, 사용자 기준에 따라 Android 알림을 분류하는 개인 프로젝트입니다. 초기 버전에서는 실기기에서 수신 알림 데이터를 확인하고 기본 필터링을 검증하는 것을 목표로 합니다. 사용자의 선호를 반영하는 AI 개인화는 이후 확장 기능으로 구상하고 있습니다.
-
-![Android](https://img.shields.io/badge/Android-166534?style=flat-square&logo=android&logoColor=white)
-
 ### 부산의 밤, 빛으로 잇다 · 3D 드론쇼 시뮬레이션
 
 C++과 OpenGL로 2,500대의 가상 드론을 움직여 부산의 바다와 도시를 6개 장면으로 표현한 비주얼컴퓨팅 수업의 3인 팀 프로젝트입니다.
@@ -51,14 +45,6 @@ C++과 OpenGL로 2,500대의 가상 드론을 움직여 부산의 바다와 도�
 - **검증과 발표** · 최종 통합본의 이동 8,829개 구간에서 최소 간격 2m 위반이 0건임을 확인하고, 제안서·중간보고서·최종 발표 자료·결과보고서를 작성했습니다.
 
 [소스 코드 및 실행 방법](https://github.com/jo-d-h/Busan-Drone-Show)
-
-## 💡 Project Ideas
-
-| 프로젝트 | 해결하려는 문제 | 상태 |
-| :--- | :--- | :--- |
-| 🎓 **University Workspace** | 여러 곳에 흩어진 강의 자료, 과제 마감, 학습 일정을 한곳에서 관리합니다. | ![Next Project](https://img.shields.io/badge/Next%20Project-1D4ED8?style=flat-square) |
-| ✈️ **Trip Workspace** | 여행 일정, 항공·숙소 가격, 식당 후보, 경비 정산을 한곳에서 관리합니다. 가격 모니터링과 근교 여행 추천도 확장 기능으로 구상하고 있습니다. | ![Concept](https://img.shields.io/badge/Concept-475569?style=flat-square) |
-| 🚌 **개인화 통학·대중교통 앱** | 자주 타는 노선과 평소 통학 시간에 맞춰 출발 시점을 판단할 수 있도록 돕는 앱입니다. | ![Backlog](https://img.shields.io/badge/Backlog-475569?style=flat-square) |
 
 ## 🛠️ Tech Stack
 
