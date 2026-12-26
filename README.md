@@ -20,7 +20,9 @@
 
 > 4인 팀 캡스톤 · **백엔드, DB, Azure 운영 담당** · 2026년 2학기
 
-![Java 17](https://img.shields.io/badge/Java%2017-B45309?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3F6212?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white) · [개발 기록 (velog)](https://velog.io/@dhcho/series/Capstone-Project)
+![Java 17](https://img.shields.io/badge/Java%2017-B45309?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3F6212?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+
+[![개발 기록 velog](https://img.shields.io/badge/velog-%EA%B0%9C%EB%B0%9C%20%EA%B8%B0%EB%A1%9D-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dhcho/series/Capstone-Project)
 
 지하차도 카메라 사진을 AI가 정상·주의·경고·위험으로 판정하면, 관리자에게 경보를 보내고 대응까지 기록하는 시스템입니다. 
 저는 **AI의 판정을 믿을 수 있는 경보로 바꾸는 백엔드**와, 사진이 끊기지 않고 서버에 도착하게 하는 **전송·운영 구조**를 맡았습니다.
@@ -51,7 +53,9 @@
 
 > 3인 팀 · **팀장, 스토리텔링·통합 담당** · 비주얼컴퓨팅 수업 (2026.11 ~ 2026.12)
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-467E9B?style=flat-square&logo=opengl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-334155?style=flat-square) · [시연 영상](https://youtu.be/J2JbHlOS91s) · [6개 장면 미리보기](https://github.com/jo-d-h/Busan-Drone-Show/blob/main/Preview/scenes_overview.png)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-467E9B?style=flat-square&logo=opengl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-334155?style=flat-square)
+
+[![시연 영상 YouTube](https://img.shields.io/badge/YouTube-%EC%8B%9C%EC%97%B0%20%EC%98%81%EC%83%81-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/J2JbHlOS91s) [![6개 장면 미리보기](https://img.shields.io/badge/GitHub-%EC%9E%A5%EB%A9%B4%20%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jo-d-h/Busan-Drone-Show/blob/main/Preview/scenes_overview.png)
 
 가상 드론 2,500대로 부산의 바다와 도시를 6개 장면으로 그리는 드론쇼 시뮬레이션입니다. 팀장으로서 **6개 장면을 하나의 이야기와 시간표로 잇고**, 세 명이 나눠 만든 코드를 **하나의 공연으로 통합**했습니다.
 
