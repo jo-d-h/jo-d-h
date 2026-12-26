@@ -51,11 +51,9 @@
 
 > 3인 팀 · **팀장, 스토리텔링·통합 담당** · 비주얼컴퓨팅 수업 (2026.11 ~ 2026.12)
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-467E9B?style=flat-square&logo=opengl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-334155?style=flat-square) · [시연 영상](https://youtu.be/J2JbHlOS91s)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-467E9B?style=flat-square&logo=opengl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-334155?style=flat-square) · [시연 영상](https://youtu.be/J2JbHlOS91s) · [6개 장면 미리보기](https://github.com/jo-d-h/Busan-Drone-Show/blob/main/Preview/scenes_overview.png)
 
 가상 드론 2,500대로 부산의 바다와 도시를 6개 장면으로 그리는 드론쇼 시뮬레이션입니다. 팀장으로서 **6개 장면을 하나의 이야기와 시간표로 잇고**, 세 명이 나눠 만든 코드를 **하나의 공연으로 통합**했습니다.
-
-![6개 장면 미리보기](https://raw.githubusercontent.com/jo-d-h/Busan-Drone-Show/main/Preview/scenes_overview.png)
 
 #### 🙋 내가 해결한 문제
 
