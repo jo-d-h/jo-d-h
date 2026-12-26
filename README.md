@@ -55,7 +55,7 @@
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-467E9B?style=flat-square&logo=opengl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-334155?style=flat-square)
 
-[![시연 영상 YouTube](https://img.shields.io/badge/YouTube-%EC%8B%9C%EC%97%B0%20%EC%98%81%EC%83%81-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/J2JbHlOS91s) [![6개 장면 미리보기](https://img.shields.io/badge/GitHub-%EC%9E%A5%EB%A9%B4%20%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jo-d-h/Busan-Drone-Show/blob/main/Preview/scenes_overview.png)
+[![시연 영상 YouTube](https://img.shields.io/badge/YouTube-%EC%8B%9C%EC%97%B0%20%EC%98%81%EC%83%81-B42318?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/J2JbHlOS91s) [![6개 장면 미리보기](https://img.shields.io/badge/Preview-6%EA%B0%9C%20%EC%9E%A5%EB%A9%B4-1D4ED8?style=flat-square)](https://github.com/jo-d-h/Busan-Drone-Show/blob/main/Preview/scenes_overview.png)
 
 가상 드론 2,500대로 부산의 바다와 도시를 6개 장면으로 그리는 드론쇼 시뮬레이션입니다. 팀장으로서 **6개 장면을 하나의 이야기와 시간표로 잇고**, 세 명이 나눠 만든 코드를 **하나의 공연으로 통합**했습니다.
 
