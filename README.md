@@ -22,14 +22,15 @@
 
 ![Java 17](https://img.shields.io/badge/Java%2017-B45309?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3F6212?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 
-지하차도 카메라 사진을 AI가 정상·주의·경고·위험으로 판정하면, 관리자에게 경보를 보내고 대응까지 기록하는 시스템입니다. 저는 **AI의 판정을 믿을 수 있는 경보로 바꾸는 백엔드**와, 사진이 끊기지 않고 서버에 도착하게 하는 **전송·운영 구조**를 맡았습니다.
+지하차도 카메라 사진을 AI가 정상·주의·경고·위험으로 판정하면, 관리자에게 경보를 보내고 대응까지 기록하는 시스템입니다. 
+저는 **AI의 판정을 믿을 수 있는 경보로 바꾸는 백엔드**와, 사진이 끊기지 않고 서버에 도착하게 하는 **전송·운영 구조**를 맡았습니다.
 
 #### 🙋 내가 해결한 문제
 
 | 문제 | 내가 한 일 | 결과 |
 | :--- | :--- | :--- |
 | 물결·반사 때문에 사진 한 장의 판정이 틀릴 수 있음 | 같은 단계가 **상향 4장, 하향 5장 연속**일 때만 확정. 신뢰도 0.6 미만, 분석 실패, 10초 지난 사진은 제외 | 순간 오판이 바로 경보로 이어지지 않음 |
-| 같은 경보 메일이 반복되면 중요한 알림을 놓침 | 역할별로 수신 단계를 나누고 **30분 중복 억제**. 새 사건의 첫 위험 경보는 예외로 발송 | 발송 21건, 중복 억제 10건, 실패 0건 (11/23 기준) |
+| 같은 경보 메일이 반복되면 중요한 알림을 놓침 | 역할별로 수신 단계를 나누고 **30분 중복 억제**. 새 사건의 첫 위험 경보는 예외로 발송 | 발송 21건, 중복 억제 10건, 실패 0건 |
 | 사진이 노트북을 거쳐 노트북이 꺼지거나 IP가 바뀌면 중단됨 | 라즈베리파이가 **Azure에 직접 접속**하도록 변경. 서비스 자동 재시작, 네트워크 자동 전환 구성 | Wi-Fi 단절과 재부팅 후 자동 복구 확인 |
 | 시설과 역할마다 볼 수 있는 정보가 달라야 함 | MySQL 스키마와 Spring Boot API 설계. **배정된 시설만** 조회하도록 권한 적용 | 판정, 경보, 조치, 알림 이력을 한 흐름으로 추적 |
 
@@ -43,7 +44,7 @@
 
 #### 🏆 팀 결과
 
-- 수조 시험에서 물을 채우자 **주의 → 경고 → 위험**이 차례로 확정되고, 단계마다 이메일 수신까지 확인했습니다. 실제 지하차도 환경 검증은 후속 과제입니다.
+- 수조 시험에서 물을 채우자 **주의 → 경고 → 위험**이 차례로 확정되고, 단계마다 이메일 수신까지 확인했습니다.
 - 교내 콜라보 프로젝트 경진대회 **최우수상** · 캡스톤디자인 경진대회 **최우수상** · 2차 모두의 창업 1라운드 참가
 
 ### 부산의 밤, 빛으로 잇다 · 3D 드론쇼 시뮬레이션
@@ -52,7 +53,7 @@
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-467E9B?style=flat-square&logo=opengl&logoColor=white) ![GLSL](https://img.shields.io/badge/GLSL-334155?style=flat-square) · [시연 영상](https://youtu.be/J2JbHlOS91s)
 
-가상 드론 2,500대로 부산의 바다와 도시를 6개 장면으로 그리는 드론쇼 시뮬레이션입니다. 저는 팀장으로서 **6개 장면을 하나의 이야기와 시간표로 잇고**, 세 명이 나눠 만든 코드를 **하나의 공연으로 통합**했습니다.
+가상 드론 2,500대로 부산의 바다와 도시를 6개 장면으로 그리는 드론쇼 시뮬레이션입니다. 팀장으로서 **6개 장면을 하나의 이야기와 시간표로 잇고**, 세 명이 나눠 만든 코드를 **하나의 공연으로 통합**했습니다.
 
 ![6개 장면 미리보기](https://raw.githubusercontent.com/jo-d-h/Busan-Drone-Show/main/Preview/scenes_overview.png)
 
