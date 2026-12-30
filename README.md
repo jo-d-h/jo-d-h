@@ -8,10 +8,7 @@ Java·Spring Boot·MySQL로 API와 DB를 설계하고, Azure에 배포해 운영
 
 동의대학교 응용소프트웨어공학 전공
 
-[![velog](https://img.shields.io/badge/velog-dhcho-087F5B?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dhcho)
-<!-- 이메일을 공개하려면 아래 주소를 바꾸고 주석을 풀어 주세요.
-[![Email](https://img.shields.io/badge/Email-B42318?style=flat-square&logo=gmail&logoColor=white)](mailto:이메일주소)
--->
+[![velog](https://img.shields.io/badge/velog-dhcho-087F5B?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dhcho) [![Email](https://img.shields.io/badge/Email-20223156%40g.deu.ac.kr-B42318?style=flat-square&logo=gmail&logoColor=white)](mailto:20223156@g.deu.ac.kr)
 
 ## 📁 대표 프로젝트
 
