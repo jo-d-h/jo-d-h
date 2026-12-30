@@ -20,16 +20,15 @@ Java·Spring Boot·MySQL로 API와 DB를 설계하고, Azure에 배포해 운영
 
 ![Java 17](https://img.shields.io/badge/Java%2017-B45309?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3F6212?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 
-[![개발 기록 velog](https://img.shields.io/badge/velog-%EA%B0%9C%EB%B0%9C%20%EA%B8%B0%EB%A1%9D-087F5B?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dhcho/series/Capstone-Project)
+[![개발 기록 velog](https://img.shields.io/badge/velog-%EA%B0%9C%EB%B0%9C%20%EA%B8%B0%EB%A1%9D-087F5B?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dhcho/series/Capstone-Project) [![자세히 보기 GitHub](https://img.shields.io/badge/GitHub-%EC%9E%90%EC%84%B8%ED%9E%88%20%EB%B3%B4%EA%B8%B0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jo-d-h/flood-detection-public)
 
 ![침수 감지 시스템 구조도: 라즈베리파이가 보낸 사진을 Azure의 AI 서버가 판정하고, Spring Boot가 단계를 확정해 이메일과 대시보드로 전달](./images/flood-architecture.png)
 
-- **오판이 경보로 이어지는 문제 방지**: 같은 단계가 상향 4장, 하향 5장 연속일 때만 확정하고, 신뢰도가 낮거나 오래된 사진은 제외했습니다.
-- **반복 경보 메일 억제**: 30분 중복 억제를 적용하되 새 사건의 첫 위험 경보는 바로 보냅니다. 발송 21건, 중복 억제 10건, 실패 0건을 기록했습니다.
-- **노트북에 의존하던 전송 구조 개선**: 라즈베리파이가 Azure에 직접 접속하도록 바꾸고, Wi-Fi 단절과 재부팅 후 자동 복구를 확인했습니다.
-- **시설별 접근 권한 적용**: 배정된 시설만 조회할 수 있게 하고, 판정·경보·조치·알림 이력을 한 흐름으로 추적하도록 DB와 API를 설계했습니다.
+- 연속된 판정으로 단계를 확정해 순간 오판이 경보로 이어지지 않게 했습니다.
+- 역할별 이메일 경보와 30분 중복 억제를 구현했습니다.
+- 라즈베리파이가 Azure에 직접 전송하도록 바꾸고, 장애 후 자동 복구를 확인했습니다.
 
-🏆 교내 콜라보 프로젝트 경진대회 **최우수상** · 캡스톤디자인 경진대회 **최우수상**
+🏆 교내 콜라보 프로젝트 경진대회 **최우수상** · 캡스톤디자인 경진대회 **최우수상** ([상장 보기](https://github.com/jo-d-h/flood-detection-public#-수상))
 
 ## 🎆 다른 프로젝트
 
