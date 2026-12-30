@@ -4,7 +4,6 @@
 
 **조동현 · Backend Developer**
 
-AI의 판정을 **믿을 수 있는 경보**로 바꾸는 백엔드를 만들었습니다.
 Java·Spring Boot·MySQL로 API와 DB를 설계하고, Azure에 배포해 운영한 경험이 있습니다.
 
 동의대학교 응용소프트웨어공학 전공
