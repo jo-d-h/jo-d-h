@@ -7,7 +7,7 @@
 AI의 판정을 **믿을 수 있는 경보**로 바꾸는 백엔드를 만들었습니다.
 Java·Spring Boot·MySQL로 API와 DB를 설계하고, Azure에 배포해 운영한 경험이 있습니다.
 
-동의대학교 응용소프트웨어공학 전공 · 부산
+동의대학교 응용소프트웨어공학 전공
 
 [![velog](https://img.shields.io/badge/velog-dhcho-087F5B?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dhcho)
 <!-- 이메일을 공개하려면 아래 주소를 바꾸고 주석을 풀어 주세요.
@@ -26,9 +26,7 @@ Java·Spring Boot·MySQL로 API와 DB를 설계하고, Azure에 배포해 운영
 
 [![개발 기록 velog](https://img.shields.io/badge/velog-%EA%B0%9C%EB%B0%9C%20%EA%B8%B0%EB%A1%9D-087F5B?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dhcho/series/Capstone-Project)
 
-<!-- 시스템 구조도나 대시보드 사진을 이 저장소에 올린 뒤 주석을 풀어 주세요.
-![시스템 구조도](./images/flood-architecture.png)
--->
+![침수 감지 시스템 구조도: 라즈베리파이가 보낸 사진을 Azure의 AI 서버가 판정하고, Spring Boot가 단계를 확정해 이메일과 대시보드로 전달](./images/flood-architecture.png)
 
 - **오판이 경보로 이어지는 문제 방지**: 같은 단계가 상향 4장, 하향 5장 연속일 때만 확정하고, 신뢰도가 낮거나 오래된 사진은 제외했습니다.
 - **반복 경보 메일 억제**: 30분 중복 억제를 적용하되 새 사건의 첫 위험 경보는 바로 보냅니다. 발송 21건, 중복 억제 10건, 실패 0건을 기록했습니다.
@@ -62,5 +60,5 @@ Java·Spring Boot·MySQL로 API와 DB를 설계하고, Azure에 배포해 운영
 
 ## 📚 Coursework & Practice
 
-- [**Problem_Solved**](https://github.com/jo-d-h/Problem_Solved): 코딩 문제 565개 풀이 (백준 122, 프로그래머스 62 중 MySQL 57, 학과 코딩 사이트 381)
+- [**Problem_Solved**](https://github.com/jo-d-h/Problem_Solved): 코딩 문제 565개 풀이 (백준 122, 프로그래머스 62 중 MySQL 57, 학과 코딩 사이트(ASCODE) 381)
 - [**university-coursework**](https://github.com/jo-d-h/university-coursework): 2022년부터 2026년 2학기까지의 수업 실습 코드
